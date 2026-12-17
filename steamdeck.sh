@@ -14,4 +14,4 @@ curl -v https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/dow
 mv decky_installer.desktop ~/Desktop
 
 echo "Install Flatpaks"
-flatpak install "$(cat packages/flatpak_steamdeck.txt)" -y
+flatpak --user install "$(cat packages/flatpak_steamdeck.txt)" -y
