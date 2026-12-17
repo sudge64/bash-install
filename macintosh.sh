@@ -50,4 +50,5 @@ echo "1.) Open Terminal
 
 10.) Press Control + X
 
-11.) OPTIONAL: Type $(ping ocsp.apple.com), it should now comeback with something like $(request timeout). This shows that your Mac and Apple’s data collection server can not connect."
+11.) OPTIONAL: Type $(ping ocsp.apple.com), it should now comeback with something like $(request timeout). This shows that your Mac and Apple’s data collection server can not connect.
+"
